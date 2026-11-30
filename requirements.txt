@@ -1,0 +1,6 @@
+streamlit
+gfw-api-python-client
+requests
+pandas
+pycountry
+pydeck
